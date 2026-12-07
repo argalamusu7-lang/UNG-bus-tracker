@@ -14,7 +14,7 @@ define('DB_NAME', getenv('MYSQLDATABASE') ?: 'railway');
 define('APP_NAME', 'UNG Bus Tracker');
 
 // GANTI URL INI DENGAN URL RAILWAY ANDA
-define('BASE_URL', getenv('BASE_URL') ?: 'https://ung-bus-tracker-production-1a4516ef.up.railway.app/');
+define('BASE_URL', getenv('BASE_URL') ?: 'ung-bus-tracker-production.up.railway.app');
 
 // ==========================================
 // KONFIGURASI TELEGRAM BOT
